@@ -1,0 +1,6 @@
+[submodule "third-party/mv-sam3d"]
+	path = third-party/mv-sam3d
+	url = git@github.com:devinli123/MV-SAM3D.git
+[submodule "third-party/sam3d"]
+	path = third-party/sam3d
+	url = org-16943930@github.com:facebookresearch/sam-3d-objects.git
